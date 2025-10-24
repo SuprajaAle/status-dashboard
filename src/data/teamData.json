@@ -1,0 +1,254 @@
+[
+  {
+    "FE_Team": "IVR",
+    "Sub_Team": "IVR",
+    "Status_with_upstream": "In Progress",
+    "Details": "IVR is not directly utilizing MW APIs. They come through Microservices. We are working with both the teams",
+    "Follow_up": "Details shared with both IVR and Microservices team, Next follow up is on Oct 20th",
+    "Risk_Status": "",
+    "Dependent_on": "Microservice (EO)"
+  },
+  {
+    "FE_Team": "ACM",
+    "Sub_Team": "Chiron",
+    "Status_with_upstream": "In Progress",
+    "Details": "Working with All ACM team sprint wise",
+    "Follow_up": "Details are shared to all ACM teams",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "ACM",
+    "Sub_Team": "Cooper",
+    "Status_with_upstream": "In Progress",
+    "Details": "Working with All ACM team sprint wise",
+    "Follow_up": "They committed to migrate",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "ACM",
+    "Sub_Team": "Continental",
+    "Status_with_upstream": "In Progress",
+    "Details": "Working with All ACM team sprint wise",
+    "Follow_up": "min of 3 legacy services to PCF APIs in PI4",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "ACM",
+    "Sub_Team": "Commander",
+    "Status_with_upstream": "In Progress",
+    "Details": "Working with All ACM team sprint wise",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "ACM",
+    "Sub_Team": "Challenger",
+    "Status_with_upstream": "In Progress",
+    "Details": "Working with All ACM team sprint wise",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "ACM",
+    "Sub_Team": "Tungsten",
+    "Status_with_upstream": "In Progress",
+    "Details": "Working with All ACM team sprint wise",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "Ecom",
+    "Sub_Team": "Ecom",
+    "Status_with_upstream": "In Progress",
+    "Details": "",
+    "Follow_up": "Discussed with Mubhasher, Next follow up is on Oct 15th",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "WKS",
+    "Sub_Team": "WKS",
+    "Status_with_upstream": "In Progress",
+    "Details": "Working with SAK teams real time",
+    "Follow_up": "WKS Status sheet has more details",
+    "Risk_Status": "WKS Modernization is now extended till 2027",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "WKS",
+    "Sub_Team": "Credit",
+    "Status_with_upstream": "Completed",
+    "Details": "",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "WKS",
+    "Sub_Team": "Finance",
+    "Status_with_upstream": "Completed",
+    "Details": "",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "RPA",
+    "Sub_Team": "Enterprise Operations",
+    "Status_with_upstream": "In Progress",
+    "Details": "5 flows are already migrated, Targetting for another 2 before freeze",
+    "Follow_up": "RPA is internally checking and share the MW legacy services details by Oct 10th",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "RPA",
+    "Sub_Team": "Audit",
+    "Status_with_upstream": "In Progress",
+    "Details": "RPA is internally checking and share the MW legacy services details by Oct 10th",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "RPA",
+    "Sub_Team": "SIAM",
+    "Status_with_upstream": "Completed",
+    "Details": "",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "RPA",
+    "Sub_Team": "Marketing",
+    "Status_with_upstream": "In Progress",
+    "Details": "RPA is internally checking and share the MW legacy services details by Oct 10th",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": "MW Legacy"
+  },
+  {
+    "FE_Team": "RPA",
+    "Sub_Team": "IT",
+    "Status_with_upstream": "In Progress",
+    "Details": "RPA is internally checking and share the MW legacy services details by Oct 10th",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "RPA",
+    "Sub_Team": "Helo",
+    "Status_with_upstream": "Completed",
+    "Details": "",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "RPA",
+    "Sub_Team": "PetsBest",
+    "Status_with_upstream": "Completed",
+    "Details": "",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "POS Tandem",
+    "Sub_Team": "POS Tandem",
+    "Status_with_upstream": "In Progress",
+    "Details": "Packets list to be worked on during PI-4 to be finalized during PI planning",
+    "Follow_up": "Sep 25th: Tandem to share list of outbound packets",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "Dapply",
+    "Sub_Team": "Dapply",
+    "Status_with_upstream": "In Progress",
+    "Details": "shared with team",
+    "Follow_up": "intergration in progress",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "Edison",
+    "Sub_Team": "Edison",
+    "Status_with_upstream": "In Progress",
+    "Details": "need to reach 352/3/4/5/6",
+    "Follow_up": "internally find the pcf apis and then reach by friday",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "B2B and B2C",
+    "Sub_Team": "B2B and B2C",
+    "Status_with_upstream": "In Progress",
+    "Details": "shared with team",
+    "Follow_up": "intergration in progress",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "I2R",
+    "Sub_Team": "I2R",
+    "Status_with_upstream": "Completed",
+    "Details": "All 7 flows completed",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "Midapps",
+    "Sub_Team": "IVA",
+    "Status_with_upstream": "In Progress",
+    "Details": "double check on recent traffic on 13th Oct",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "Midapps",
+    "Sub_Team": "EO",
+    "Status_with_upstream": "In Progress",
+    "Details": "18 legacy services are migrated to PCF received outbound packets",
+    "Follow_up": "15th to identify next set of next call is on Oct 16th",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "Midapps",
+    "Sub_Team": "Midapps",
+    "Status_with_upstream": "In Progress",
+    "Details": "use fdmq",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "Midapps",
+    "Sub_Team": "ACECUBE",
+    "Status_with_upstream": "In Progress",
+    "Details": "use fdmq",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": ""
+  },
+  {
+    "FE_Team": "Synapps",
+    "Sub_Team": "Synapps",
+    "Status_with_upstream": "In Progress",
+    "Details": "353 packet is in integration testing",
+    "Follow_up": "",
+    "Risk_Status": "",
+    "Dependent_on": "353"
+  }
+]
