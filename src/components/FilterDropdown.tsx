@@ -45,37 +45,37 @@ export function FilterDropdown({
   };
 
   return (
-    <div className="flex flex-col gap-2" ref={dropdownRef}>
-      <label className="text-sm font-medium text-gray-700">{label}</label>
+    <div className="flex flex-col gap-1.5" ref={dropdownRef}>
+      <label className="text-[12px] font-medium text-slate-700">{label}</label>
       <div className="relative">
         <button
           type="button"
           disabled={disabled}
           onClick={() => !disabled && setIsOpen(!isOpen)}
-          className={`w-full px-4 py-3 text-left bg-white border border-gray-200 rounded-xl
-            flex items-center justify-between transition-all duration-200
-            ${disabled ? 'opacity-50 cursor-not-allowed bg-gray-50' : 'hover:border-gray-300 hover:shadow-sm cursor-pointer'}
-            ${isOpen ? 'border-blue-500 shadow-md' : ''}`}
+          className={`w-full px-3.5 py-2.5 text-left bg-white border border-slate-200 rounded-lg
+            flex items-center justify-between transition-all duration-150 text-[13px]
+            ${disabled ? 'opacity-50 cursor-not-allowed bg-slate-50' : 'hover:border-slate-300 cursor-pointer'}
+            ${isOpen ? 'border-slate-400 shadow-sm' : ''}`}
         >
-          <span className={value ? 'text-gray-900' : 'text-gray-400'}>
+          <span className={value ? 'text-slate-900' : 'text-slate-400'}>
             {value || placeholder}
           </span>
           <ChevronDown
-            className={`w-5 h-5 text-gray-400 transition-transform duration-200 ${
+            className={`w-4 h-4 text-slate-400 transition-transform duration-150 ${
               isOpen ? 'rotate-180' : ''
             }`}
           />
         </button>
 
         {isOpen && (
-          <div className="absolute z-50 w-full mt-2 bg-white border border-gray-200 rounded-xl shadow-lg overflow-hidden animate-fadeIn">
-            <div className="p-2 border-b border-gray-100">
+          <div className="absolute z-50 w-full mt-1.5 bg-white border border-slate-200 rounded-lg shadow-lg overflow-hidden animate-fadeIn">
+            <div className="p-2 border-b border-slate-100">
               <input
                 type="text"
                 placeholder="Search..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full px-3 py-2 text-sm border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full px-3 py-2 text-[13px] border border-slate-200 rounded-md focus:outline-none focus:ring-1 focus:ring-slate-400 focus:border-slate-400"
                 onClick={(e) => e.stopPropagation()}
               />
             </div>
@@ -85,14 +85,14 @@ export function FilterDropdown({
                   <button
                     key={option}
                     onClick={() => handleSelect(option)}
-                    className={`w-full px-4 py-3 text-left text-sm transition-colors duration-150
-                      ${value === option ? 'bg-blue-50 text-blue-700 font-medium' : 'text-gray-700 hover:bg-gray-50'}`}
+                    className={`w-full px-3.5 py-2.5 text-left text-[13px] transition-colors duration-100
+                      ${value === option ? 'bg-slate-100 text-slate-900 font-medium' : 'text-slate-700 hover:bg-slate-50'}`}
                   >
                     {option}
                   </button>
                 ))
               ) : (
-                <div className="px-4 py-3 text-sm text-gray-400 text-center">
+                <div className="px-3.5 py-2.5 text-[13px] text-slate-400 text-center">
                   No results found
                 </div>
               )}
